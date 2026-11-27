@@ -74,3 +74,18 @@ model_autopsy/backend/__pycache__/
 # Sealed blind-scoring condition key (never commit; evaluator must not see it)
 model_autopsy/benchmarks/.sealed/
 model_autopsy/.m10_work/
+
+# Imported conversation attachments (private chat data — never publish)
+.cloud-attachments/
+
+# Local readiness/runtime state produced by agent runs (regenerated)
+.readiness.json
+
+# CatBoost training diagnostics (generated per run)
+catboost_info/
+
+# Local SQLite runtime databases (paper-trading account + earnings cache)
+application_files/data/
+
+# Unreferenced clinic-style sample table (confirm provenance before publishing)
+multi_clinic_fixed_noleak.csv
